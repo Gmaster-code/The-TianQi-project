@@ -1,0 +1,6 @@
+{
+  "name": "PolyMath — Editor de Superficies 4D",
+  "description": "Editor interactivo de superficies matemáticas 2D/3D/4D con puntos de control clave, picos curvados, plantillas paramétricas, ejes cíclicos o abiertos y exportación multiformato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

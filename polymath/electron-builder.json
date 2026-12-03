@@ -2,15 +2,13 @@
   "appId": "com.polymath.surfaceeditor",
   "productName": "PolyMath",
   "directories": {
-    "output": "release",
-    "buildResources": "build"
+    "output": "release"
   },
   "files": [
     "dist/**/*",
     "electron/**/*"
   ],
   "win": {
-    "icon": "build/icon.ico",
     "target": [
       {
         "target": "portable",
@@ -21,13 +19,5 @@
         "arch": ["x64"]
       }
     ]
-  },
-  "mac": {
-    "target": ["dmg"],
-    "icon": "build/icon.png"
-  },
-  "linux": {
-    "target": ["AppImage"],
-    "icon": "build/icon.png"
   }
 }
